@@ -953,6 +953,22 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-59": {
+    tag: "Home buying tips",
+    color: "#2E6FA8",
+    title: "That Earnest Money Check: What It Really Is, and When You Get It Back",
+    body: [
+      "<p>You find the house. You make the offer. The seller says yes. And then someone asks you for a check — a few thousand dollars, due in a couple of days — and nobody's really explained what it is.</p>",
+      "<p>That's earnest money. And if you're buying in Northwest Indiana right now, you should understand it before you're writing the check, not after.</p>",
+      "<p>Here's what it is in plain English: a good-faith deposit that tells the seller you're serious. In Indiana it's usually about 1% of the purchase price. On a $300,000 house — right around Lake County's median list price of $302,450 — that's about $3,000. On a $200,000 starter in Hammond or Griffith, closer to $2,000. In a bidding war, some buyers offer more to stand out. Right now, with homes sitting about 54 days and nearly a third of listings taking a price cut, most buyers around here don't need to stretch.</p>",
+      "<p>The first thing people get wrong: it's not an extra fee. That money goes toward your down payment or closing costs when the deal closes. It comes back to you in the math at the end.</p>",
+      "<p>The second thing: you can get it back. If the inspection turns up a cracked foundation or a roof at the end of its life, and you walk away under your inspection contingency, your earnest money comes back. Same if the financing falls through under your financing contingency. But — and this is the part I want you to hear — you have to follow the deadline in the contract. Contingencies have clocks on them. Miss the deadline and the seller has a real argument that the money is theirs.</p>",
+      "<p>Who holds it? Usually the title company, or sometimes the listing brokerage. It's not sitting in the seller's pocket while you wait for closing. It's held by a neutral party, and the purchase agreement spells out exactly who has it and when it's due — typically within a few days of acceptance. Have that money ready before you make the offer. I've watched buyers scramble for it, and scrambling is how mistakes happen.</p>",
+      "<p>So the takeaway is simple: have your earnest money ready before you offer, know your contingency deadlines cold, and don't let anyone rush you past them. That's how you protect a few thousand dollars that should be yours either way.</p>",
+      "<p>If you're thinking about buying in Highland, Munster, Crown Point, or anywhere in Lake County, call me and we'll talk through the offer before you write anything. That's the part I'm here for.</p>",
+      SIGNOFF
+    ]
+  },
   "article-57": {
     tag: "Home buying tips",
     color: "#2E6FA8",
