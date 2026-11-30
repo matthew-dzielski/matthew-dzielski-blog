@@ -953,6 +953,22 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-60": {
+    tag: "Market update",
+    color: "#8E5AA8",
+    title: "Munster vs. Dyer, 8 Months After the Trains Started",
+    body: [
+      "<p>Eight months ago, the map changed for these two towns. On March 31, the South Shore Line's Monon Corridor started running — eight miles of new track from Hammond down to a brand-new station on the Munster/Dyer line, at Main Street and Allison Road. Five weekday morning trains run straight to Chicago with no transfer, about 50 to 55 minutes, and five come back in the evening rush. Parking is free.</p>",
+      "<p>So the question I keep getting now is the obvious one: Munster or Dyer?</p>",
+      "<p>They share a station, but they're different buys. Here's how they actually compare, with the numbers as they stand right now.</p>",
+      "<p>Start with price. For the three months ending in October, Redfin put Dyer's median sale at $362,048 and Munster's at $349,257. That's about a $13,000 gap. At today's 7.28% rate with 20% down, it works out to roughly $70 a month more in principal and interest in Dyer — about $1,982 a month versus about $1,912, before taxes and insurance. One honest caveat: these medians flipped from the summer window, when Munster was the higher one. A median moves with the mix of what sold, so treat this as a snapshot, not a trend.</p>",
+      "<p>Now taxes, where Dyer claws it back. Dyer's 2026 certified gross tax rate is 2.5288 per $100 of assessed value; Munster's is 2.8261. On a $350,000 house, that's about $8,851 a year in Dyer versus about $9,891 in Munster — roughly $1,000 a year less, before the homestead deduction and Indiana's 1% cap bring the real bill down. Over a few years, that tax gap quietly eats the price gap.</p>",
+      "<p>Then the two things no spreadsheet settles. Schools: Munster has its own district, the School Town of Munster. Dyer is part of Lake Central, the Tri-Town district it shares with St. John and Schererville. Different districts, different programs, different feel — and the exact address still decides the assignment, so check it before you fall in love with a house. And trains: Munster has two stations, Munster Ridge plus the shared Munster/Dyer stop. Dyer has the terminus itself on its doorstep, with the main lot on the Munster side and overflow on the Dyer side.</p>",
+      "<p>So which one wins? It depends what you're buying for. If the monthly payment and the tax bill matter most, Dyer's math is hard to ignore. If you want your own school district and a second station to choose from, Munster has the edge. The train made both of them Chicago commuter towns in a way they simply weren't a year ago — and that's the real story here.</p>",
+      "<p>If you're weighing the two, call me. We'll run the taxes and the payment on the actual addresses you're looking at, not the town medians — and we'll drive both before you decide.</p>",
+      SIGNOFF
+    ]
+  },
   "article-59": {
     tag: "Home buying tips",
     color: "#2E6FA8",
