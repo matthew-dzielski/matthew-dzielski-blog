@@ -969,6 +969,22 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-61": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Just Got the Keys? The First-Week Checklist Nobody Hands You at Closing",
+    body: [
+      "<p>Closing day is a blur. You sign, you get the keys, everyone shakes hands, and then you're standing in a house that's yours with no idea where to start. Here's the list I give my buyers for that first week.</p>",
+      "<p>Change or rekey the locks. The sellers, their family, a dog walker, a contractor from three years ago: you have no idea how many copies of those keys exist. Do this first.</p>",
+      "<p>Find your main water shutoff and make sure it actually turns. In a Northwest Indiana winter, the worst time to look for it is with water on the floor. If it's stuck, get it fixed now.</p>",
+      "<p>Label the breaker panel while the house is still empty. Flip each breaker, see what goes dark, and write it down. Future you will be grateful.</p>",
+      "<p>Test every smoke and carbon monoxide detector, and put fresh batteries in all of them. Then replace the furnace filter and write the date on it so you know when it's due again.</p>",
+      "<p>Move your utilities into your name: gas, electric, water, and trash. Some towns handle water and trash differently, so call the town hall if you're not sure who to contact.</p>",
+      "<p>File your homestead deduction with your county auditor. It's the step new owners forget most, and it lowers your property tax bill.</p>",
+      "<p>Last, pull out your inspection report and walk the house with it. Make a short \"fix it this year\" list and a \"someday\" list. Owning a house goes a lot smoother when you know what's coming.</p>",
+      SIGNOFF
+    ]
+  },
   "article-59": {
     tag: "Home buying tips",
     color: "#2E6FA8",
