@@ -969,6 +969,22 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-62": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Hanging Christmas Lights Without Wrecking Your House",
+    body: [
+      "<p>This is my favorite week to drive around Highland. The lights start going up, the inflatable snowmen show up on the lawns, and every block gets a little brighter. But I also walk a lot of houses in the spring, and I can usually tell who hung their lights the hard way. Here's how to do it so your house looks just as good in April.</p>",
+      "<p>Skip the nails and staples. It's tempting to grab the staple gun and go, but every staple through a shingle or into the fascia is a hole, and water finds holes. Plastic gutter and shingle clips slide on and come off without leaving a mark. They're the single best thing you can do for your roof this season.</p>",
+      "<p>Use outdoor-rated everything. Indoor lights and thin indoor extension cords aren't built for snow, freezing rain, and Northwest Indiana wind. Check the tag on the box. If it doesn't say outdoor, it stays inside.</p>",
+      "<p>Inspect every strand before it goes up. Lay them out on the garage floor and look for cracked insulation, bare wire, or broken sockets. A strand that's been crushed in a storage bin for a year can be a fire risk. If it looks rough, toss it.</p>",
+      "<p>Plug in the right way. Use a GFCI outdoor outlet, the kind with the test and reset buttons, so it shuts off if water gets in. And don't daisy-chain a dozen strands end to end. Spread them across outlets and follow the limit on the package.</p>",
+      "<p>Respect the ladder. Set it on solid, level ground, have someone hold the bottom, and don't lean out past the rails. If the gutters or the ground are icy, wait for a better day. No display is worth a fall.</p>",
+      "<p>Put your lights on a timer. A simple outdoor timer turns them on at dusk and off at bedtime, so you're not running them all night or forgetting them when you leave town.</p>",
+      "<p>When January comes, be patient. Lights frozen to the gutters will bend the gutters and crack shingles if you pull them. Wait for a thaw, unclip them gently, and store them coiled so next year starts easier. Who on your street goes all out every year? I'd love to hear about it.</p>",
+      SIGNOFF
+    ]
+  },
   "article-61": {
     tag: "Homeowner tips",
     color: "#3E8E5A",
