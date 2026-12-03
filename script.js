@@ -1070,6 +1070,20 @@ var ARTICLES = {
       "<p>I know — nobody buys a house dreaming about tax forms. But this is the easiest money in homeownership. You already did the hard part. You bought the house. File the form, keep the money.</p>",
       SIGNOFF
     ]
+  },
+  "article-63": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Before You Light the First Fire of the Season",
+    body: [
+      "<p>December is fireplace season in Northwest Indiana, and the first fire of the year is one of the best nights a house can give you. It is also the one night a year when the boring checks matter most, because everything you skip shows up fast once there's a real fire going.</p>",
+      "<p>Start with the damper. Open it all the way — not halfway, not \"I think it's open.\" Then shine a light up the flue and look. You're looking for a bird's nest, a pile of leaves, or a damper that won't budge. If you can't see daylight up there, don't light it yet. That's a chimney sweep's job, not a match's job, and a blocked flue sends smoke straight back into your living room.</p>",
+      "<p>Next, test your smoke and carbon monoxide detectors. Just press the button on each one. If one doesn't chirp, fix that before the fire, not after. A fireplace and a furnace running together on a cold night are exactly when a carbon monoxide detector earns its keep, and a detector with a dead battery is just a plastic circle on the ceiling.</p>",
+      "<p>Burn dry wood only. Seasoned wood catches cleanly and burns hot. Wet wood hisses, smokes, and coats the inside of your chimney with creosote — the sticky stuff chimney fires are made of. If a log hisses when it catches, set it aside. And never burn trash, treated lumber, or painted wood. Treated wood puts chemicals in the smoke, and wrapping paper flares fast and throws sparks up the flue.</p>",
+      "<p>Put the screen back on before you light it, and keep everything flammable well back from the hearth — blankets, stockings, the pile of gifts waiting to be wrapped. A spark only needs one soft landing spot. And when the fire is done, let the ashes cool completely before you scoop them out, into a metal can, stored outside and away from the house. Ashes can hold heat far longer than they look like they should.</p>",
+      "<p>None of this is about being afraid of your fireplace. It's about the first fire being a good one instead of a smoky one. Ten minutes of checking, and then you get the part that makes December worth it — the room warm, the fire going, and nothing to worry about. If anything up there doesn't look right, or the fireplace hasn't been used in years, have a chimney sweep look at it before the season gets going. That's what they're for.</p>",
+      SIGNOFF
+    ]
   }
 };
 
