@@ -280,6 +280,47 @@ section { padding: 88px 0; }
 
 .read-link:hover { color: var(--copper); }
 
+/* ---------- Blog filters + load more ---------- */
+.blog-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 0 32px;
+}
+.filter-btn {
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1.5px solid var(--navy);
+  background: #fff;
+  color: var(--navy);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.filter-btn:hover { border-color: var(--copper); color: var(--copper); }
+.filter-btn.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+.card[hidden] { display: none; }
+.load-more {
+  display: block;
+  margin: 36px auto 0;
+  font: inherit;
+  font-weight: 600;
+  padding: 14px 30px;
+  border-radius: 999px;
+  border: none;
+  background: var(--navy);
+  color: #fff;
+  cursor: pointer;
+}
+.load-more:hover { background: var(--navy-deep); }
+.load-more[hidden] { display: none; }
+@media (max-width: 640px) {
+  .filter-btn { font-size: 0.82rem; padding: 8px 14px; }
+}
+
 /* ---------- Dialog ---------- */
 .dialog-backdrop {
   position: fixed;
