@@ -1071,6 +1071,24 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-64": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "After the First Big Snow, Take a Lap Around Your House",
+    body: [
+      "<p>The first real snow of the season is when small problems around a house show up. Most of them take a few minutes to fix with a shovel and a pair of gloves. So after the plows go by, put your boots on and take a lap around the outside of your house. Here's what to check.</p>",
+      "<p>1. Furnace and water heater vents. A lot of newer high-efficiency furnaces and water heaters vent through two white plastic pipes that come out of a side wall, usually close to the ground. One pulls air in, and the other pushes exhaust out. If a drift covers them, the furnace may shut itself off to stay safe, or exhaust can back up. Clear the snow around both pipes by hand, and check them again after windy nights. Not sure where yours are? Find out today, before you need to know.</p>",
+      "<p>2. Dryer vent. Find the flap on the outside wall and make sure snow or ice isn't holding it shut. A blocked dryer vent traps heat and lint, and you don't want either one.</p>",
+      "<p>3. Gas meter. Keep snow off the meter and the pipes going into it. If ice builds up, brush it off gently with a broom. Never chip at it with a shovel, and never kick it. If you smell gas, leave the house and call your gas company from outside.</p>",
+      "<p>4. Foundation and window wells. When you shovel the walk, throw the snow away from the house, not up against it. Snow piled on the foundation or packed into window wells turns into water at your basement wall when it melts.</p>",
+      "<p>5. Downspouts. Make sure the extensions are still attached and not buried. When the melt comes, you want that water carried away from the house, not dumped next to it.</p>",
+      "<p>6. Go easy on the salt. Rock salt is hard on newer concrete and on the garage floor, where it drips off the car. On steps and walks, sand or a pet-safe ice melt is gentler, and it's easier on your dog's paws.</p>",
+      "<p>7. Low roof edges. If heavy snow is sitting on a low roof edge or over a porch, pull it down with a roof rake while you stand on the ground. Do not climb onto an icy roof. Nothing on that list is worth a fall.</p>",
+      "<p>That's the whole lap. Here in Northwest Indiana we'll get plenty more snow before spring, so make it a habit after every big storm.</p>",
+      "<p>If you're thinking about buying or selling in Indiana this winter, or just have a question about your house, reach out anytime.</p>",
+      SIGNOFF
+    ]
+  },
   "article-63": {
     tag: "Homeowner tips",
     color: "#3E8E5A",
