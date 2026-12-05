@@ -1071,6 +1071,24 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-65": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Heading Out of Town for the Holidays? Set Your House Up Before You Go",
+    body: [
+      "<p>December is the month half of Northwest Indiana seems to leave town. Kids are out of school, the in-laws are a state away, and suddenly your house is sitting empty for four or five days in the coldest stretch of the year.</p>",
+      "<p>An empty house in December is fine — as long as you set it up before you go. Here's the ten-minute walk-through I recommend before you lock the door.</p>",
+      "<p><strong>First, the heat.</strong> Don't turn it off, and don't drop it to 50 to save a few bucks. Keep it at 55 or higher. That's the line that keeps your pipes from freezing when the temperature drops overnight, and a burst pipe in an empty house is the kind of thing you find out about from a neighbor calling you, not from walking in the door.</p>",
+      "<p><strong>Second, the water.</strong> Shut off the water to the washing machine hoses. Those rubber hoses are one of the most common leak sources in a house, and they love to let go when nobody's home to hear it. If you're going to be gone more than a few days, shutting off the main is worth considering too — just know where it is before you need it.</p>",
+      "<p><strong>Third, make the house look lived in.</strong> Put a couple of lights on timers, inside and out. A house sitting dark for a week is obvious from the street. Timers are cheap, they take five minutes to set, and they do more for security than almost anything else.</p>",
+      "<p><strong>Fourth, the mail and the packages.</strong> Hold the mail while you're gone, and ask a neighbor to grab anything that shows up anyway. Same goes for the driveway — if it snows while you're away and nobody touches it, that's a billboard that says nobody's home. A neighbor with a shovel is the best security system there is.</p>",
+      "<p><strong>Fifth, the key.</strong> Leave one with someone you trust. Not under the mat, not in the fake rock, not in the mailbox. With a person. If something goes wrong — a leak, a furnace that quits, a package that needs bringing in — that person is the difference between a small fix and a disaster you drive home to.</p>",
+      "<p><strong>One more thing before you go:</strong> check the water heater. If it has a vacation mode, use it. If it doesn't, turning it down a notch while you're away is fine — just don't turn it off completely in a cold house.</p>",
+      "<p>That's it. Heat, water, lights, mail, key. Ten minutes, and you can actually relax on the trip instead of wondering what your house is doing without you.</p>",
+      "<p>If you're staying home this year, enjoy the quiet week — December in Northwest Indiana is slow for a reason, and slow is good.</p>",
+      SIGNOFF
+    ]
+  },
   "article-64": {
     tag: "Homeowner tips",
     color: "#3E8E5A",
