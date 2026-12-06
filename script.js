@@ -1071,6 +1071,28 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-66": {
+    tag: "Home buying tips",
+    color: "#2E6FA8",
+    title: "Hammond Has 86 Houses for Sale. Here's How I'd Buy One of Them.",
+    body: [
+      "<p>Hammond has 86 houses for sale right now.</p>",
+      "<p>Let that sink in. A whole city — Robertsdale, Woodmar, Hessville, all of it — and 86 listings. A year ago it was 123. New listings are down almost 18% this year, so the buyers already looking are competing for a smaller pool.</p>",
+      "<p>Here's the part that surprises people: prices didn't jump. The typical Hammond home sold for $195,900 in October, about $4,000 less than a year earlier. What changed is how the sale goes. Last October, sellers got 93.6% of their asking price. This October they got 96.5%. Homes went from listing to sale in 27 days instead of 36.</p>",
+      "<p>That's roughly $5,700 on a median-priced home that used to come off the price during negotiation and now doesn't. You're not negotiating against high prices in Hammond. You're negotiating against a short list.</p>",
+      "<p>So how do you actually buy one? Don't start by scrolling listings. Start by picking your era.</p>",
+      "<p>Hammond's neighborhoods were built in different decades, and that matters more than the listing photos. Robertsdale is 1920s-30s bungalow country. Woodmar was planned in the 1920s around garden blocks, full of brick Tudors. Hessville is split by the Norfolk Southern tracks, prewar on one side and postwar on the other. South Hammond runs from 1920s homes near 165th Street to postwar housing farther south. North and Central Hammond, around Calumet and Hohman, are the oldest blocks.</p>",
+      "<p>A 1926 bungalow and a 1950s Hessville house can list for the same price and need completely different things after closing. Pick the era that fits your repair budget, not just your taste.</p>",
+      "<p>Then do three things before the right one shows up:</p>",
+      "<p>First, get pre-approved. Twenty-seven days from listing to sale leaves no room to start paperwork after you've already fallen for a house.</p>",
+      "<p>Second, know your number and your walk-away. At 96.5% of asking, the old \"offer 10% under and meet in the middle\" play doesn't work. Come in strong and clean — a shorter inspection window, a flexible closing date. Don't waive the inspection.</p>",
+      "<p>Third, set your alerts and be ready to tour the week a house lists, not the weekend after. With 1.8 months of supply, the good ones don't wait.</p>",
+      "<p>One more thing: Hammond's Homebound program lists up to $10,000 in down payment help toward an existing home — close to the gap you can no longer count on negotiating away. Confirm eligibility with the city and your lender.</p>",
+      "<p>If you already own in Hammond, flip the whole thing around. You're selling into one of the thinnest markets in Lake County, and your home's condition will shape your price more than the market will.</p>",
+      "<p>Hammond is still the cheapest way into Lake County homeownership, and right now it's also the fastest-moving. The buyers who win there aren't the ones offering the most money. They're the ones who knew what they wanted before the listing ever went live.</p>",
+      SIGNOFF
+    ]
+  },
   "article-65": {
     tag: "Homeowner tips",
     color: "#3E8E5A",
@@ -1165,6 +1187,91 @@ var ARTICLES = {
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && !backdrop.hidden) closeDialog();
   });
+
+  // Blog organization: topic filters + show 12 at a time.
+  var TOPIC_OF = {
+    "home buying tips": "buying", "buying": "buying", "first-time buyers": "buying",
+    "market update": "market",
+    "homeowner tips": "owning", "home inspection": "owning",
+    "choosing a town": "towns", "neighborhood spotlight": "towns", "investors": "towns"
+  };
+  var TOPICS = [
+    ["all", "All"], ["buying", "Buying a home"], ["market", "Market updates"],
+    ["owning", "Owning your home"], ["towns", "Towns & investing"]
+  ];
+  var PAGE = 12;
+  var grid = document.querySelector("#blog .card-grid");
+  if (grid) {
+    var cards = Array.prototype.slice.call(grid.querySelectorAll(".card"));
+    cards.forEach(function (c) {
+      var t = c.querySelector(".card-tag");
+      var key = t ? t.textContent.trim().toLowerCase() : "";
+      c.setAttribute("data-topic", TOPIC_OF[key] || "buying");
+    });
+    var activeTopic = "all";
+    var shown = PAGE;
+
+    var bar = document.createElement("div");
+    bar.className = "blog-filters";
+    bar.setAttribute("role", "group");
+    bar.setAttribute("aria-label", "Filter posts by topic");
+    TOPICS.forEach(function (t) {
+      var count = t[0] === "all" ? cards.length : cards.filter(function (c) {
+        return c.getAttribute("data-topic") === t[0];
+      }).length;
+      if (!count) return;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "filter-btn";
+      b.setAttribute("data-topic", t[0]);
+      b.textContent = t[1] + " (" + count + ")";
+      b.addEventListener("click", function () {
+        activeTopic = t[0];
+        shown = PAGE;
+        render();
+      });
+      bar.appendChild(b);
+    });
+    grid.parentNode.insertBefore(bar, grid);
+
+    var more = document.createElement("button");
+    more.type = "button";
+    more.className = "load-more";
+    more.addEventListener("click", function () {
+      shown += PAGE;
+      render();
+    });
+    grid.parentNode.insertBefore(more, grid.nextSibling);
+
+    function render() {
+      var match = cards.filter(function (c) {
+        return activeTopic === "all" || c.getAttribute("data-topic") === activeTopic;
+      });
+      cards.forEach(function (c) { c.hidden = true; });
+      match.slice(0, shown).forEach(function (c) { c.hidden = false; });
+      var left = match.length - shown;
+      more.hidden = left <= 0;
+      more.textContent = "Show more posts (" + Math.max(left, 0) + " more)";
+      bar.querySelectorAll(".filter-btn").forEach(function (b) {
+        var on = b.getAttribute("data-topic") === activeTopic;
+        b.classList.toggle("active", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+    render();
+  }
+
+  // Shared links like #article-65 open that post directly.
+  function openFromHash() {
+    var id = (location.hash || "").replace("#", "");
+    if (/^article-\d+$/.test(id) && ARTICLES[id]) {
+      var blog = document.getElementById("blog");
+      if (blog) blog.scrollIntoView({ block: "start" });
+      openArticle(id);
+    }
+  }
+  window.addEventListener("hashchange", openFromHash);
+  openFromHash();
 
   // Smooth scrolling for anchor links.
   document.querySelectorAll('a[href^="#"]').forEach(function (a) {
