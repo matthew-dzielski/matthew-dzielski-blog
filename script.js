@@ -1071,6 +1071,24 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-67": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Selling This Winter? Your House Has to Look Good at 4:30 in the Afternoon",
+    body: [
+      "<p>Here's something sellers forget in December: most of your showings will happen in the dark.</p>",
+      "<p>The sun sets before 4:30 now. A buyer pulling up to your house in Highland or Munster at 5 o'clock isn't seeing the yard or the fresh paint. They're seeing the porch light, the glow in the windows, and whether the walk looks safe to cross. That first look happens in about ten seconds, and you don't get it back.</p>",
+      "<p>So if you're selling this winter, forget the big projects. Get the light right.</p>",
+      "<p>Turn on every light before a showing. Not just the overheads — the lamps, the under-cabinet lights in the kitchen, the light over the stove. A house that buyers have to light room by room feels empty. A house that's already lit feels lived in.</p>",
+      "<p>Put the lamps on timers. You don't want to be racing home from work to flip switches before a 5:30 showing, and you definitely don't want a buyer walking into a dark house because you got stuck on the Borman. Timers are a few dollars and they solve the whole problem.</p>",
+      "<p>Match your bulbs. Walk through the house and look at the color of the light. If the living room is warm and the kitchen is that cold blue-white, it looks patchy and unfinished. Warm white everywhere. It costs almost nothing and it makes every room feel like the same house.</p>",
+      "<p>Then step outside and look at your own front door the way a buyer would. Is the porch bulb burned out? Is the walk shoveled and salted? Is there a mat and a place to put wet boots just inside the door? In winter, the entry is the first room of the house. Boots, coats, salt stains — that's all normal life, but a buyer notices it in the first minute, so give them somewhere for it to go.</p>",
+      "<p>And keep the heat steady. Not blasting, just comfortable. A buyer who walks into a cold house starts wondering about the furnace, even when the furnace is fine. Warm air and warm light together tell them this house takes care of people.</p>",
+      "<p>One more thing, and it matters more in winter than any other season: take the listing photos on a bright day, with every light on inside. The photos are what get a buyer to book the showing in the first place, and in December they're doing most of the selling before anyone ever pulls into the driveway.</p>",
+      "<p>Winter sellers get fewer showings than spring sellers. That's just how it is. But the buyers who are out in December are serious — nobody tours houses in the cold for fun. So make every showing count. Light the house like someone's coming home to it, because that's exactly what the buyer is trying to picture.</p>",
+      SIGNOFF
+    ]
+  },
   "article-66": {
     tag: "Home buying tips",
     color: "#2E6FA8",
