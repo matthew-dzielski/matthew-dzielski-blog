@@ -1071,6 +1071,23 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-68": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Your House Is Too Dry (or Too Wet) This Winter. Here's How to Tell.",
+    body: [
+      "<p>Winter in Northwest Indiana is hard on a house in a way most people never think about. It's not just the snow on the roof. It's the air inside.</p>",
+      "<p>The furnace runs all day and dries everything out. Then a cold snap rolls in off the lake and any moisture in the house heads straight for the coldest surface it can find, which is usually your windows. Most homes around here swing between too dry and too wet all winter long.</p>",
+      "<p>Here's how to tell which one you've got.</p>",
+      "<p>Too dry looks like static shocks every time you touch a doorknob, cracked lips, a scratchy throat in the morning, and little gaps opening up between hardwood boards. Trim can shrink and doors can start to rattle in their frames. Wood is basically giving up its water to the air.</p>",
+      "<p>Too wet looks like water or frost on the inside of your windows, a musty smell in a closet or corner, black spots on the window sills, and peeling paint near the bathroom ceiling. That's the one I'd worry about more, because wet wood and drywall turn into mold and rot.</p>",
+      "<p>The fix starts with a hygrometer. It's a small gauge you can grab at any hardware store, and it tells you the humidity in the room. I'd aim for about 30 to 40 percent most of the winter. When it drops near zero outside, go lower, closer to 30 or even the high 20s. If the windows are sweating, that's your house telling you to turn it down.</p>",
+      "<p>If you have a whole-house humidifier on the furnace, find the dial and check it. A lot of them get set once and forgotten. Change the pad every season too, because a crusty old pad doesn't do much.</p>",
+      "<p>If the house is too wet, run the bathroom fan during showers and for 20 minutes after. Use the range hood when you cook. Don't push furniture right up against cold exterior walls, and keep the floor vents open and clear so warm air reaches the windows.</p>",
+      "<p>None of this is fancy. It's ten minutes and a cheap gauge, and it can save your floors, your windows, and your trim from a long winter.</p>",
+      SIGNOFF
+    ]
+  },
   "article-67": {
     tag: "Homeowner tips",
     color: "#3E8E5A",
