@@ -1071,6 +1071,22 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-70": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Your Water Heater Picks the Coldest Night of the Year to Quit",
+    body: [
+      "<p>Water heaters never quit on a nice Tuesday in May. They quit at 2 a.m. in January, when it's 20 degrees outside and the shower goes cold halfway through. I don't know why it works that way. It just does.</p>",
+      "<p>So every December is a good time to spend five minutes with yours. That's it. Five minutes, once a year, and it tells you almost everything you need to know.</p>",
+      "<p>First, look at the base. Any rust, any damp spot, any little puddle that wasn't there before — that's your water heater telling you it's on borrowed time. A tank doesn't get better from here. It just gets worse, usually at the worst possible moment.</p>",
+      "<p>Second, listen to it while it's heating. If it pops or rumbles like a coffee pot, that's sediment built up on the bottom. The tank is working harder than it should, burning more energy, wearing itself out faster. It's not an emergency today. It's a warning.</p>",
+      "<p>Third, check the sticker. There's a label on the side with the manufacture date. Most tanks last about 8 to 12 years. If yours is 10 or older, you're not in trouble — you're just on the clock. And knowing that now, in December, is worth a lot more than finding out in February.</p>",
+      "<p>Fourth, look around it. If you've got boxes stacked against it, paint cans on top of it, or a pile of stuff blocking the vents, clear it. The thing needs air, and if something ever goes wrong you want to reach the shutoff without moving a mountain first.</p>",
+      "<p>That's the whole check. If everything looks fine, you're done until next year. If the base is rusty or the sticker says it's older than your car, start planning now. Get a couple quotes while you can pick the day. Figure out what size and type you have — snap a photo of the label and keep it on your phone, because the day it quits is not the day you want to be guessing.</p>",
+      "<p>Snow's coming Monday and the lows drop into the 20s next week. Go look at yours this weekend, before the cold does the deciding for you.</p>",
+      SIGNOFF
+    ]
+  },
   "article-69": {
     tag: "Homeowner tips",
     color: "#3E8E5A",
