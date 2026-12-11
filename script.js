@@ -1071,6 +1071,22 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-69": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Your Attic Is Supposed to Be Cold",
+    body: [
+      "<p>Here's something that sounds backwards: your attic is supposed to be cold in the winter.</p>",
+      "<p>The attic sits above the insulation, outside the heated part of the house. When it's cold up there, the snow on your roof stays put until the weather melts it evenly. When it's warm up there, the snow melts from underneath, the water runs down to the cold edge of the roof, refreezes, and builds an ice dam. And an ice dam is just a pile of ice holding back a little pond of water — and shingles are made to shed water running downhill, not to hold back a pond.</p>",
+      "<p>So on a cold day, pop your head up there and look around. It takes five minutes.</p>",
+      "<p>First, look for frost. If you see a white coating on the underside of the roof deck, or little frosty tips on the nails poking through, warm, damp air from the house is getting in and not getting out. That frost melts when the temperature climbs, drips onto your insulation and drywall, and gets blamed on a roof leak that isn't a leak at all.</p>",
+      "<p>Second, find your bathroom fan. Follow the duct and see where it ends. In a lot of older houses around here, it just stops in the attic. That means every shower dumps a cloud of warm, wet air right onto the cold roof deck. If yours ends in the attic, getting it vented outside is one of the best fixes you can make. Same goes for the dryer vent — that one should never end in the attic either.</p>",
+      "<p>Third, look at the soffit vents — the little vents under the eaves, around the edge of the roof. They let cold air in low and push damp air out high, usually through a ridge vent at the peak. Don't cover them with insulation. I know it feels wrong to let cold air into the top of your house on purpose, but blocking those vents traps the moisture up there, and that's what makes the frost and the ice dams.</p>",
+      "<p>Fourth, look at the insulation itself. You want a nice even blanket across the attic floor, all the way out to the edges, without thin spots or gaps around light fixtures and the attic hatch. If you can see bare spots or the insulation looks dark and dirty in places, that's air leaking through from the rooms below. The hatch is a classic one — it's basically a hole in your ceiling with a piece of plywood over it.</p>",
+      "<p>None of this is a big project. It's a flashlight, a ladder, and five minutes on a cold afternoon — and a cold, dry attic is a roof that lasts.</p>",
+      SIGNOFF
+    ]
+  },
   "article-68": {
     tag: "Homeowner tips",
     color: "#3E8E5A",
