@@ -1071,6 +1071,23 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-71": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Your Sump Pump Is the One Thing in Your Basement You Forget Until It Matters",
+    body: [
+      "<p>December in Northwest Indiana has a rhythm: freeze, thaw, freeze again. Snow melts on a 40-degree afternoon, the ground is still frozen solid underneath, and all that water has nowhere to go except down — and sometimes, into your basement.</p>",
+      "<p>That's when your sump pump earns its keep. And it's the one thing in the house most of us never think about until the carpet's wet.</p>",
+      "<p>Here's the five-minute check I'd do this weekend.</p>",
+      "<p>First, go look at the pit. Lift the lid and make sure the float moves freely — no cords, no debris, nothing leaning against it. A stuck float is a pump that never turns on, and you won't know until the water's already rising.</p>",
+      "<p>Second, test it. Pour a bucket of water into the pit and listen for the pump to kick on. You should hear it run, then shut off once the water's gone. If it runs and runs, or doesn't start at all, that's your answer — get someone out to look at it before the next thaw, not after.</p>",
+      "<p>Third — and this is the one most people skip — walk outside and find where the discharge pipe ends. If it's frozen shut, the pump can run all day and the water still ends up back in your basement. If it's dumping right against the foundation, same problem, slower. The pipe should send water well away from the house, and it should be clear of snow and ice.</p>",
+      "<p>One more thing worth knowing: your pump needs power to run, and winter storms are exactly when power goes out. If your basement has a history of water, a battery backup is worth a conversation with a plumber. Not a sales pitch — just the thing that keeps working when the lights don't.</p>",
+      "<p>Most flooded basements I hear about aren't a broken pump. They're a frozen discharge line, a stuck float, or a pump nobody tested since last spring. Five minutes now beats a wet basement in January.</p>",
+      "<p>Go look at yours this weekend. You'll be glad you did.</p>",
+      SIGNOFF
+    ]
+  },
   "article-70": {
     tag: "Homeowner tips",
     color: "#3E8E5A",
