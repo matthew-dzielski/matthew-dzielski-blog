@@ -1071,6 +1071,22 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-72": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Winter Is the Best Time to Test Your House for Radon. Here's Why.",
+    body: [
+      "<p>Most winter home checks are about things you can see. Ice on the roof. Water in the basement. A furnace making a noise it didn't make last year.</p>",
+      "<p>Radon isn't one of those. You can't see it, you can't smell it, and your house won't give you any sign it's there. It's a gas that forms in the soil, works its way up, and slips into the house through cracks and gaps in the foundation. Once it's inside, it just sits in the air you breathe. Testing is the only way to know whether your house has a problem.</p>",
+      "<p>And here's the part that makes December useful: winter is the best time to test. A short-term radon test wants closed-house conditions — windows shut, doors shut except for normal coming and going. In Northwest Indiana in December, your house is already living that way. You're not doing anything special. You're just using the season.</p>",
+      "<p>The test itself is about as simple as home projects get. Pick up a short-term kit, set it in the lowest level of the house you actually spend time in — the finished basement, or the first floor if there's no basement living space. Keep it away from drafts and exterior doors, follow the days listed on the box, then seal it up and mail it to the lab. That's it. No tools, no contractor, no hole in anything.</p>",
+      "<p>Then you get a number, measured in pCi/L. Here's how to read it. The EPA recommends fixing your home if the level is 4 pCi/L or higher. Between 2 and 4, they recommend seriously considering it, because there's no level that's proven completely safe. Under 2, you can relax and retest down the road, especially after any big renovation.</p>",
+      "<p>If your number comes back high, don't panic and don't ignore it either. Radon is fixable. A certified mitigator installs a vent system that pulls the gas out from under the foundation and sends it outside before it gets into your living space. It's a known problem with a known solution — which is exactly why finding out early matters.</p>",
+      "<p>That last part is worth thinking about if selling is anywhere in your future. A high radon reading that shows up during a buyer's inspection becomes a negotiation under time pressure. The same reading found this winter, on your own schedule, is just a project you handle and document. Same house, same fix, completely different stress level.</p>",
+      "<p>So here's my ask for this weekend: if you've never tested, or you honestly can't remember when you last did, grab a kit and start it. Five minutes of effort, and you'll know something real about the air in your house.</p>",
+      SIGNOFF
+    ]
+  },
   "article-71": {
     tag: "Homeowner tips",
     color: "#3E8E5A",
