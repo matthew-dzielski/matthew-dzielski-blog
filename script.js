@@ -1071,6 +1071,24 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-73": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Turn Everything Off. Then Watch Your Water Meter.",
+    body: [
+      "<p>Here's a test I wish every homeowner in Northwest Indiana would run once a year. It costs nothing, it takes two minutes of actual effort, and it can save you real money.</p>",
+      "<p>Turn off everything that uses water. Every faucet. The washer, the dishwasher — make sure they're done, not mid-cycle. Don't flush. Then go find your water meter. In a lot of Highland, Munster, and Hammond homes, it's on a basement wall right where the main line comes in from the street.</p>",
+      "<p>Now look at it. Most meters have a little dial or a small spinning indicator that moves when water is flowing. If everything in your house is off and that dial is still creeping, water is going somewhere it shouldn't.</p>",
+      "<p>Want to be sure? Write down the reading, wait two hours without using any water, and read it again. That's the EPA's own test. If the number changed, you probably have a leak.</p>",
+      "<p>How big a deal is this? The EPA's WaterSense program says the average household leaks nearly 10,000 gallons a year. That's not a burst pipe. That's the quiet stuff — and the quiet stuff is exactly what this test catches.</p>",
+      "<p>The number one suspect is your toilet. A worn flapper — the rubber seal in the tank — can leak water into the bowl all day without making a sound. Here's how to check: put a few drops of food coloring in the tank, wait 10 minutes without flushing, and look in the bowl. Color in the bowl means the flapper isn't sealing. Flush right after so the dye doesn't stain anything. A new flapper is a cheap part and a ten-minute fix.</p>",
+      "<p>While you're at it, walk the house. Look under every sink. Check around the water heater. Listen for a toilet that refills itself for no reason. Check the hose bibs outside, especially after the kind of cold we've had — a split pipe doesn't always announce itself right away.</p>",
+      "<p>One more clue: your water bill. If a winter month jumps compared to the same month last year, and you weren't filling a pool in January, something's running that shouldn't be.</p>",
+      "<p>If the meter test says you have a leak and you can't find it, that's when you call a plumber — and now you're calling with information instead of a guess. That alone can save you the cost of a fishing expedition.</p>",
+      "<p>Two minutes, no tools, and you'll know something about your house you didn't know this morning. Run it this weekend and tell me what you find.</p>",
+      SIGNOFF
+    ]
+  },
   "article-72": {
     tag: "Homeowner tips",
     color: "#3E8E5A",
