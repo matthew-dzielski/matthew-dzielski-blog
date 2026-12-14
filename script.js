@@ -1071,6 +1071,22 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-74": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Your Dryer Is Working Harder Than It Should. Check the Vent Outside.",
+    body: [
+      "<p>Here is a two-minute check you can do today, no tools needed. Start your dryer. Walk outside to where it vents — on a lot of our brick ranches in Highland, Griffith, and Hammond, that's a white flap on a side wall, not far from the laundry room. Watch it while the dryer runs.</p>",
+      "<p>The flap should push open and you should feel warm air coming out with some force. If it barely lifts, flutters, or you see lint hanging around the edges, your vent run is clogged. That is not a small thing, and December is exactly when it matters most.</p>",
+      "<p>The U.S. Fire Administration found that failure to clean was the leading factor in 31% of home clothes dryer fires. Dryer fires also peak in winter. Think about why: heavier clothes, more loads, blankets and towels going through constantly, and a vent run nobody has looked at since the dryer was installed.</p>",
+      "<p>Cleaning the lint screen after every load is the habit everyone knows. It is not enough on its own. Fine lint gets past the screen and builds up inside the duct, especially where the run bends, sags, or stretches a long way to reach an outside wall. A crushed or kinked flexible duct behind the dryer makes it worse — and in plenty of Northwest Indiana homes, that duct has been shoved back and forgotten for years.</p>",
+      "<p>The warning signs inside the house are just as clear. Clothes taking two cycles to dry. The top of the dryer feeling hot to the touch. A burning smell while it runs. Lint collecting around the door seal. Any one of those means stop guessing and get the vent cleaned.</p>",
+      "<p>Here is my honest take: if your vent run is short and straight, a brush kit from the hardware store can handle it. If it runs up through a wall, across a ceiling, or out a second-story wall like a lot of newer builds in Schererville, Dyer, and St. John, pay a pro. The cleaning costs far less than a new dryer — and it is not in the same conversation as a fire.</p>",
+      "<p>And one rule worth keeping: do not run the dryer when you leave the house or go to bed. If something goes wrong, you want to be home and awake to catch it.</p>",
+      "<p>Do the flap check today. Two minutes, outside, while a load runs. If the air is weak, you have your answer.</p>",
+      SIGNOFF
+    ]
+  },
   "article-73": {
     tag: "Homeowner tips",
     color: "#3E8E5A",
