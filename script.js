@@ -1071,6 +1071,23 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-75": {
+    tag: "Home buying tips",
+    color: "#2E6FA8",
+    title: "That House Has a Pool. In December, You Can't See It.",
+    body: [
+      "<p>Every winter, a few houses in Northwest Indiana hit the market with a pool out back, and every one of them has the same problem: you can't see the pool. It's under a cover until spring. You're being asked to buy something you can't look at.</p>",
+      "<p>That doesn't mean you should skip the house. It means you shift from looking to asking.</p>",
+      "<p>First, leave the cover alone. Pulling a winter cover back in the cold can tear it, dump snow and debris into the water, and leave you on the hook for the damage. You learn more from questions than from a peek.</p>",
+      "<p>Second, ask for ages. How old is the liner, or the plaster if it's a concrete pool? How old are the pump, the filter and the heater? A liner, a pump and a heater each have a lifespan, and knowing where they are in it tells you a lot about what's coming.</p>",
+      "<p>Third, ask who closed it. A pool closed by a service company usually comes with a record: chemicals, water level, lines blown out, what they noticed. A pool that was closed by the owner might be fine too, but you want to know. Ask for any service or repair records from the last few years, and ask straight out whether it's had a leak.</p>",
+      "<p>Fourth, check the paperwork and the fence. Was the pool permitted? Does the fence and gate setup meet your town's rules? Every town in Lake County handles this through its own building department, so it's worth a call.</p>",
+      "<p>Fifth, call your insurance agent before you make an offer. A pool can change your homeowner's policy and your liability coverage, and you want that number before you commit, not after.</p>",
+      "<p>Last, talk with your agent about how to handle a pool you can't inspect yet. A general home inspection in December won't tell you much about it, so plan for a pool check once it can be opened, and work out how that fits your offer and timeline.</p>",
+      "<p>A pool can be the best part of a house or the most expensive surprise in it. In winter, the only way to know which is to ask the right questions.</p>",
+      SIGNOFF
+    ]
+  },
   "article-74": {
     tag: "Homeowner tips",
     color: "#3E8E5A",
