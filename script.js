@@ -1071,6 +1071,25 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-76": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Run the Guest Bathroom Before Your Guests Do",
+    body: [
+      "<p>Christmas is nine days out. If family is coming to your place in Highland, Munster, Hammond — anywhere around Northwest Indiana — here's a two-minute job to do this week, before anybody walks in with a suitcase.</p>",
+      "<p>Go run the guest bathroom. All of it.</p>",
+      "<p>Run the sink for about 30 seconds. Run the shower or tub for a minute. Flush the toilet. If there's a laundry sink that never gets used, run that too. Then take a pitcher of water down to the basement and pour it slowly into the floor drain.</p>",
+      "<p>Here's why. Every drain in your house has a curved pipe under it called a trap. That curve holds a little water on purpose. The water is a seal — it's what stops sewer smell from traveling back up the drain and into the room.</p>",
+      "<p>When a bathroom gets used every day, the trap refills itself and you never think about it. When a bathroom sits empty for a few weeks, that water slowly evaporates. Winter makes it worse, because your furnace is pulling moisture out of the air the whole time it's running. Once the trap is dry, there's nothing between your guest room and the sewer line but an open pipe.</p>",
+      "<p>That's how a clean house ends up smelling like something is badly wrong. Nothing is broken. A drain just dried out.</p>",
+      "<p>The basement floor drain is the one almost everybody forgets, because nothing ever pours water into it on purpose. It can sit dry for months. If your basement has a faint sewer smell you can't place, start there. A pitcher or two of water, poured in slow, refills the seal.</p>",
+      "<p>Then wait a few minutes and check. If the smell fades, you found it and you fixed it for free. Put a note on the calendar to do it once a month through winter and you'll stay ahead of it.</p>",
+      "<p>If the smell doesn't clear after you've refilled every drain — or if you hear gurgling from other fixtures when water runs — that's a different problem, and it's time to call a plumber instead of guessing.</p>",
+      "<p>Same goes if you're getting a house ready to sell in January. A buyer walking into a bathroom that smells like sewer doesn't think \"dry trap.\" They think \"big plumbing problem,\" and they price that fear into their offer or just walk. Two minutes with the faucets running protects you from a conclusion that isn't true.</p>",
+      "<p>So before the guests, before the listing photos, before any of it: run the water nobody's been running.</p>",
+      SIGNOFF
+    ]
+  },
   "article-75": {
     tag: "Home buying tips",
     color: "#2E6FA8",
