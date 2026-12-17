@@ -1071,6 +1071,24 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-77": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Don't Run Your Oven's Self-Clean Cycle This Week",
+    body: [
+      "<p>Christmas is eight days out. If family is coming to your place in Highland, Munster, Hammond — anywhere around Northwest Indiana — you're probably looking at your kitchen right now and making a list.</p>",
+      "<p>Cross one thing off it: running the oven's self-clean cycle.</p>",
+      "<p>I know the temptation. The oven floor has a year of drips baked onto it, guests are coming, and there's a button that promises to fix it while you do something else. Push that button this week and you are gambling your Christmas dinner on the oldest parts in your oven.</p>",
+      "<p>Here's what self-clean actually does. It locks the door shut and heats the inside to somewhere around 800 to 900 degrees, then holds it there for two to four hours until everything burned on turns to ash. That's far hotter, for far longer, than anything you cook. It's the hardest job the oven ever does.</p>",
+      "<p>And the parts that fail under that heat aren't the ones you can see. The thermal fuse is a safety device that cuts power if things get too hot — once it blows, it doesn't reset, and the oven is just dead. The door lock motor sits right above all that heat, and when it gives up, the door can stay locked long after the oven cools down. The control board, the electronics behind the panel, cooks right along with everything else.</p>",
+      "<p>None of that means self-clean breaks a healthy oven every time. It means the cycle finds the part that was already tired — and eight days before Christmas is exactly when you can't afford to find out which part that is. A fuse that dies in January is a repair visit. The same fuse dying this week is a ham with nowhere to go, and every appliance tech in Lake County already booked solid.</p>",
+      "<p>Appliance repair folks say the same thing every holiday season: don't run self-clean within two weeks of a day you really need the oven. We're inside that window now.</p>",
+      "<p>So clean it the boring way. Pull the racks, wipe out the loose stuff, use a little baking soda paste on the worst spots, and call it good. If your oven has a steam-clean cycle, that's the low-heat option made for exactly this. And if the grime really bothers you, put self-clean on the calendar for January, when a dead oven is an inconvenience instead of a family story.</p>",
+      "<p>One more thing, if you're selling in the new year: same rule applies before listing photos. A clean oven photographs fine after a hand wipe. A locked oven door during a showing raises questions you don't want to answer.</p>",
+      "<p>Nobody remembers a spotless oven floor. Everybody remembers the year Christmas dinner came from a neighbor's kitchen.</p>",
+      SIGNOFF
+    ]
+  },
   "article-76": {
     tag: "Homeowner tips",
     color: "#3E8E5A",
