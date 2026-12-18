@@ -1071,6 +1071,24 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-78": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Your Ceiling Fan Has a Winter Setting. Flip It Before Christmas.",
+    body: [
+      "<p>Look up at your ceiling fan. Go ahead, I'll wait.</p>",
+      "<p>If it hasn't moved since September, or it's still blowing air straight down on the couch, it's set up for July. And in Northwest Indiana in December, July settings don't do you any favors.</p>",
+      "<p>Here's the part most people never hear: a ceiling fan is supposed to spin two different ways depending on the season. In summer, counterclockwise — looking up at it from below — so it blows air down and you feel a breeze. That's the whole point in summer. Moving air makes your skin feel cooler.</p>",
+      "<p>Winter is the opposite. Flip it to clockwise, on low speed. Clockwise means the blades travel the same direction clock hands do, judged from underneath, looking up.</p>",
+      "<p>Why bother? Because warm air rises. Your furnace heats the room, that warm air floats up, and a good chunk of it sits by the ceiling where nobody lives. The couch feels chilly, the thermostat says it's fine, and somebody cranks the heat. A fan running clockwise on low pulls air gently up through the middle of the room, pushing that warm layer out and down the walls — back to where people sit, slowly enough that you don't feel a draft. That's what the Department of Energy and ENERGY STAR both tell homeowners to do.</p>",
+      "<p>The speed matters as much as the direction. Low. The lowest setting it has. Run it on medium or high in winter and you just get a cold breeze with extra steps. The test is simple: stand under it while it's running. If you feel air moving on your face, it's still in summer mode. In winter mode you should feel almost nothing directly underneath.</p>",
+      "<p>Flipping it takes about two minutes. Most fans have a small slider switch on the fan body, just below the blades. Turn the fan off first, let the blades stop completely, then slide the switch the other way. Some newer fans do it from the remote or an app instead. Either way, that's it. No tools, no ladder gymnastics beyond reaching the switch.</p>",
+      "<p>Where does this help most? Rooms with vaulted or high ceilings, where warm air gets stranded up top. And the room where everybody ends up after Christmas dinner next week — in most Highland, Munster and Hammond houses, that's the room with the fan in it.</p>",
+      "<p>One honest limit: the fan doesn't make heat, and it won't fix a room that's cold because of bad windows or a furnace problem. It just puts the warmth you already paid for back down at couch level.</p>",
+      "<p>So this weekend, before the house fills up, look up and flip the switch. Then set a reminder to flip it back when the weather turns in spring. Your fan has been able to do this the whole time. It was just waiting on you.</p>",
+      SIGNOFF
+    ]
+  },
   "article-77": {
     tag: "Homeowner tips",
     color: "#3E8E5A",
