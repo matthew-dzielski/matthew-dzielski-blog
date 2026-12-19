@@ -1071,6 +1071,24 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-79": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Your Real Christmas Tree Is Drying Out. Go Check the Stand.",
+    body: [
+      "<p>If you've got a real Christmas tree in the living room, I want you to do one thing before you finish reading this: go check the water in the stand.</p>",
+      "<p>Not tonight. Not when you get around to it. Now, because if you're like most people, you filled it the day the tree went up, topped it off once, and haven't looked since. Meanwhile that tree has been sitting in a heated house in Northwest Indiana in December, with the furnace running around the clock, quietly drying out.</p>",
+      "<p>Here's why it matters. A fresh, well-watered tree is hard to burn. A dry one goes up fast. The National Fire Protection Association puts it plainly: add water every day to keep the tree hydrated. Between 2020 and 2024, U.S. fire departments responded to an average of 143 home fires a year involving Christmas trees. Nearly half were electrical problems. About one in four was a heat source too close to the tree. Both of those numbers are preventable, and neither fix costs anything.</p>",
+      "<p>So here's the two-minute check, this weekend, before the house fills up.</p>",
+      "<p>First, the water. The base of the trunk should be under water at all times. If the stand is dry, fill it, and then make it a daily habit — same time as coffee works fine. Plain water is all it needs.</p>",
+      "<p>Second, the needles. Run your hand along a branch. On a fresh tree, the needles bend and stay put. If they snap off and rain down on the floor, the tree is drying out past the point of no return. When a tree gets there, it comes down — even if Christmas isn't over, and even if it still looks fine from the couch.</p>",
+      "<p>Third, the distance. Keep the tree at least 3 feet from anything that makes heat: fireplace, radiator, heat vent, candles, a space heater. In a lot of Highland, Munster and Hammond living rooms, the tree ends up squeezed into the corner right next to a vent because that's where it fits. Measure it. Three feet is farther than you think.</p>",
+      "<p>Fourth, the lights. Unplug them when you go to bed and when you leave the house. Every night, every time. \"Just running to the store\" is exactly when nobody's home to catch a problem. And while you're at it, make sure the tree isn't blocking a door or the path out of the room.</p>",
+      "<p>That's the whole list. Water, needles, distance, lights. A watering can and a tape measure.</p>",
+      "<p>Real trees are worth it — the smell alone beats anything in a spray can. Just don't let yours spend Christmas week drying out in the corner unnoticed. Go check the stand.</p>",
+      SIGNOFF
+    ]
+  },
   "article-78": {
     tag: "Homeowner tips",
     color: "#3E8E5A",
