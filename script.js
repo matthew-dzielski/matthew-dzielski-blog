@@ -1071,6 +1071,24 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-81": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Warming Up the Guest Room? Set the Space Heater Up Right.",
+    body: [
+      "<p>Every house has one. The bedroom at the end of the hall, over the garage, on the corner that takes the wind. In Highland, Munster, Hammond — doesn't matter. That room runs five degrees colder than the rest of the house, and this is the week somebody you love is sleeping in it.</p>",
+      "<p>So out comes the space heater. Fine. But it is safe set up right and genuinely dangerous set up wherever it fits, plugged into whatever is close.</p>",
+      "<p>Before you plug anything in, check the register. Is it open? Is a dresser parked in front of it, or a stack of gift bags, or the laundry basket that lives there now? You would be surprised how often the cold room is just a blocked vent and a closed door. Fix that first and you might not need the heater at all.</p>",
+      "<p>If you do use one, here are the rules, and they are not complicated.</p>",
+      "<p>Three feet. Clear space on every side — front, sides, and back. Bedding, curtains, clothes, wrapping paper, the pile of coats on the chair. Three feet is farther than you think, so actually look at it instead of eyeballing it.</p>",
+      "<p>Wall outlet only. Plug it straight into the wall, never an extension cord, never a power strip. A heater pulls a heavy, steady load, and cords and strips are not built for it. If the plug or the outlet feels hot while it runs, turn it off and stop using that outlet until an electrician looks at it.</p>",
+      "<p>Flat and stable. Hard floor, not the rug, not a nightstand, not the edge of the bed. If you are buying one, get the tip-over and overheat shutoffs. They cost about the same and they matter.</p>",
+      "<p>And the rule that gets broken every December: turn it off when you leave the room, and turn it off before anybody goes to sleep. I know. The whole point was keeping the room warm overnight. Warm it up in the evening, shut it down at bedtime, and put an extra blanket on the bed. Your guest will be fine. A heater running unattended next to bedding is how a good Christmas turns into a story nobody wants to tell.</p>",
+      "<p>One more thing, since guests are coming anyway: if that room is cold every single winter, that is worth knowing before you ever sell. Buyers notice the cold bedroom on a December showing the same way your guests do. Sometimes it is a register, sometimes it is insulation, sometimes it is a duct run that was never right. Better to find out on your schedule than during an inspection.</p>",
+      "<p>Set it up right, warm the room, shut it off, add the blanket. Done.</p>",
+      SIGNOFF
+    ]
+  },
   "article-79": {
     tag: "Homeowner tips",
     color: "#3E8E5A",
