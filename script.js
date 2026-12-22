@@ -1071,6 +1071,23 @@ var ARTICLES = {
       SIGNOFF
     ]
   },
+  "article-82": {
+    tag: "Homeowner tips",
+    color: "#3E8E5A",
+    title: "Before You Cook Christmas Dinner, Go Find Your Fire Extinguisher",
+    body: [
+      "<p>Christmas week is when kitchens in Northwest Indiana work the hardest. Big meals, extra burners going, guests standing around talking while something fries. It's also when a small kitchen fire is most likely to catch you off guard.</p>",
+      "<p>So today, before any of that starts, go find your fire extinguisher. Actually walk to it. If you had to think about where it is, that's your answer — move it somewhere you'll remember under pressure.</p>",
+      "<p>Where it belongs: mounted near the kitchen exit, where you can grab it on your way out. Not over the stove. Not beside the stove. If the fire is on the stove, you should never have to reach through it to get the one tool that puts it out. And not buried under the sink behind the cleaning bottles, either. An extinguisher you have to dig for is an extinguisher you won't use in time.</p>",
+      "<p>While you're standing there, give it the one-minute check. The gauge needle should sit in the green — red on either side means it needs service or replacement. The pin should be in place with the tamper seal unbroken. No dents, no rust, nozzle clear, nothing stacked in front of it. That's the whole inspection, and it's worth doing once a month, not just at Christmas.</p>",
+      "<p>Check the date on the label while you're at it. If it's old, beat up, or the gauge is out of the green, replace it this week. A new one costs less than most of what's going on the Christmas table, and hardware stores in Highland, Munster, and Hammond all carry them.</p>",
+      "<p>Now the part people get wrong. If grease in a pan catches fire, do not throw water on it, and do not pick the pan up and run for the door. Slide a lid over the pan, turn the heat off, and let it sit. That starves it. Water on burning grease just spreads it.</p>",
+      "<p>If you do use the extinguisher, remember PASS: pull the pin, aim at the base of the fire — not the flames — squeeze the handle, and sweep side to side. Only on a small fire, only with your back to the exit, and only while someone else is getting people out and calling 911. If it's bigger than a pan or a wastebasket, skip the heroics. Get everybody out and let the fire department do their job.</p>",
+      "<p>One more spot to check: the garage. If you keep one out there, same one-minute check. And ideally there's one on every level of the house, near the stairs or an exit.</p>",
+      "<p>That's it. Find it, check the gauge, move it where it belongs. Ten minutes today beats hoping you remember on Christmas.</p>",
+      SIGNOFF
+    ]
+  },
   "article-81": {
     tag: "Homeowner tips",
     color: "#3E8E5A",
